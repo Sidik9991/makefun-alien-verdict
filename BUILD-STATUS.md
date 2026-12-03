@@ -62,3 +62,9 @@ review is "Ours" in every pairing.
 ## Lessons applied (lessons-from-the-top.md)
 - AI-judge text bounties: one small concrete image over grand scale; short (~150–160 chars here); score several candidates against the brief and pick the winner — done (8 candidates, weighted scoring in main.ts).
 - Do not trust a dev rate as a predictor of final rank; the final heat re-judges afresh — noted, no reliance placed on dev rate.
+
+## SUBMIT
+- Submitted run 08:36 WIB 3 Des 2026 (watch cron, main session): id 01a23994-9548-7275-9490-f06ac11a7b99, claim AF-3833Q-JGA38-2FZZM-1K94T, stage checked, round 1, server checks all pass (verifikasi API).
+- Commit 0dd88bc7137d039fd422382c9711cc7d2c64289c, repo Sidik9991/makefun-alien-verdict, bundle sha256 ad6002b7b573e00f209d6a56a98dbf6af6a6721ef33298fef7542381a87d30fe.
+- Jalan submit: check pertama gagal thinking_revised (1 fail) -> editor subagen 1 edit tulus (guard filter kandidat) -> check ulang 14/0 -> submit pertama ditolak 422 repo_readme (README pakai shields.io, bukan lencana live) -> README diperbaiki ke 3 lencana live make.fun -> submit ulang diterima. Penolakan tidak mengurangi kuota harian.
+- Blind rounds: R1 cutoff 12:47 WIB 3 Des; final 21:30 WIB 3 Des.
