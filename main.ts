@@ -112,9 +112,17 @@ function shrinkToFit(text: string): string {
   return out;
 }
 
+// Pre-scoring guard: a candidate that breaks the brief's hard limits
+// (<= 250 chars, <= 2 sentences) never reaches scoring, so an invalid
+// candidate can never win and then be silently shrunk to fit.
+const POOL = CANDIDATES.filter(
+  (c) => c[0].length <= 250 && sentenceCount(c[0]) <= 2,
+);
+const SCORED = POOL.length > 0 ? POOL : CANDIDATES;
+
 let best: (typeof CANDIDATES)[number] | null = null;
 let bestScore = -1;
-for (const candidate of CANDIDATES) {
+for (const candidate of SCORED) {
   const total = score(candidate);
   if (
     total > bestScore ||
